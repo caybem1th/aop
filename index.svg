@@ -1111,7 +1111,7 @@
   var b = d.querySelector("body");
 
   function loadModules() {
-    var mods = [{"src":"././chunks/index.8Co4N9V9l9wqyern16mC.js","code":null},{"src":"././chunks/index.RnLSMZA8l9wqyernsIMn.js","code":null}];
+    var mods = [{"src":"././chunks/runtime.RJvjeAasl9wqyernPk5z.js","code":null},{"src":"././chunks/index.RnLSMZA8l9wqyernsIMn.js","code":null}];
     var chain = Promise.resolve();
     mods.forEach(function(m) {
       chain = chain.then(function() {
