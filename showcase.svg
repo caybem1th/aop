@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%" style="position: fixed; top: 0; left: 0;">
+  <style><![CDATA[html,body{scrollbar-color:var(--color-bg-hover) transparent;scrollbar-width:thin;height:100%;min-height:0;overflow:hidden}body::-webkit-scrollbar{width:6px}body::-webkit-scrollbar-thumb{background:var(--color-bg-hover);border-radius:3px}.lesson-shell{flex-direction:column;width:min(1100px,100%);height:100dvh;min-height:0;margin:0 auto;padding:14px 24px 16px;display:flex}.lesson-content{flex-direction:column;flex:auto;min-height:0;display:flex}.lesson-back{color:var(--color-text-muted);border-radius:7px;flex:none;align-self:flex-start;align-items:center;gap:6px;margin:0 0 10px -8px;padding:6px 8px;font-size:13px;font-weight:500;text-decoration:none;transition:color .12s,background-color .12s;display:inline-flex}.lesson-back:hover{background:var(--color-bg-hover);color:var(--color-text-default)}.lesson-back svg{width:15px;height:15px}.lesson-header{flex:none;align-items:center;gap:12px;min-width:0;margin-bottom:12px;display:flex}.lesson-header .lesson-actions{flex:none;align-items:center;gap:8px;margin-left:auto;display:flex}.lesson-mark.active{border-color:var(--color-bg-active);background:var(--color-bg-hover);color:var(--color-text-default)}.lesson-mark.active svg{fill:var(--color-iris);stroke:var(--color-iris)}.lesson-icon{border:1px solid var(--color-border,var(--color-bg-hover));background:var(--color-bg-overlay);object-fit:cover;border-radius:9px;flex:none;width:40px;height:40px}.lesson-title{color:var(--color-text-default);letter-spacing:-.01em;text-overflow:ellipsis;white-space:nowrap;margin:0;font-size:18px;font-weight:600;overflow:hidden}.lesson-stage{border:1px solid var(--color-border,var(--color-bg-hover));background:var(--color-bg-overlay);border-radius:8px;flex:auto;min-height:0;position:relative;overflow:hidden;box-shadow:0 2px 8px #0000001f}.lesson-embed{background:var(--color-bg-overlay);border:0;width:100%;height:100%;display:block}.lesson-loading{background:var(--color-bg-overlay);color:var(--color-text-muted);justify-content:center;align-items:center;gap:9px;font-size:13px;display:flex;position:absolute;inset:0}.lesson-loading[hidden]{display:none}.lesson-loading[data-error=true]{color:var(--color-love)}.lesson-spinner{border:2px solid var(--color-border,var(--color-bg-hover));border-top-color:var(--color-iris);border-radius:50%;width:15px;height:15px;animation:.8s linear infinite c-spin}@keyframes c-spin{to{transform:rotate(360deg)}}.c-actions{flex:none;justify-content:flex-end;gap:8px;margin-top:8px;display:flex}.lesson-btn{border:1px solid var(--color-border,var(--color-bg-hover));background:var(--color-bg-surface);height:34px;color:var(--color-text-muted);cursor:pointer;border-radius:8px;justify-content:center;align-items:center;gap:7px;padding:0 12px;font-size:12px;font-weight:500;text-decoration:none;transition:background-color .12s,border-color .12s,color .12s;display:inline-flex}.lesson-btn:hover{border-color:var(--color-bg-active);background:var(--color-bg-hover);color:var(--color-text-default)}.lesson-btn:focus-visible{outline:2px solid var(--color-iris);outline-offset:2px}.lesson-btn svg{width:14px;height:14px}.lesson-empty{min-height:0;color:var(--color-text-muted);text-align:center;flex:auto;place-content:center;justify-items:center;gap:12px;display:grid}.lesson-empty i{color:var(--color-text-subtle)}.lesson-empty h1{color:var(--color-text-default);margin:0;font-size:16px;font-weight:600;line-height:1.4}@media (width<=600px){.lesson-shell{padding:12px 14px}.lesson-back{margin-left:-6px}.lesson-icon{width:34px;height:34px}.lesson-title{font-size:16px}.lesson-header .lesson-btn{height:32px;padding:0 10px}}@media (height<=480px){.lesson-shell{padding-block:8px}.lesson-back{margin-bottom:6px;padding-block:3px}.lesson-header{margin-bottom:6px}.lesson-icon{width:32px;height:32px}.lesson-header .lesson-btn{height:30px}}@media (prefers-reduced-motion:reduce){.lesson-spinner{animation:none}}
+]]></style>
+  <foreignObject x="0" y="0" width="100%" height="100%">
+    <head xmlns="http://www.w3.org/1999/xhtml" style="display: none"><meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta name="theme-color" content="#1e1e2e" />
+      <meta name="description" content="SuperSite." />
+      <title>SuperSite</title>
+      <link rel="preload" href="./chunks/txtd-90f53f20.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+      <link rel="stylesheet" href="././chunks/entry.EpSTrvs4l9wqyernobH_.css" /></head>
+    <body xmlns="http://www.w3.org/1999/xhtml" class="bg-bg-default text-text-default h-full">
+      <main class="lesson-shell"><a href="./business" class="lesson-back"><i data-lucide="chevron-left"></i>gm4</a><div class="lesson-content"><div class="lesson-empty"><i data-lucide="gamepad-2" class="h-8 w-8"></i><h1>gm4 not found.</h1><a href="./business" class="lesson-btn"><i data-lucide="chevron-left"></i>Back to library</a></div></div></main>
+    </body>
+  </foreignObject>
+  <script><![CDATA[
+(function() {
+  var ns = "http://www.w3.org/1999/xhtml";
+  var body = document.querySelector("body");
+  if (!body) return;
+  var head = document.querySelector("head");
+  if (!head) { head = document.createElementNS(ns, "head"); body.prepend(head); }
+  Object.defineProperty(document, "head", { get: function() { return head; }, configurable: true });
+  Object.defineProperty(document, "body", { get: function() { return body; }, set: function() {}, configurable: true });
+  try {
+    if (typeof HTMLDocument !== "undefined" && typeof XMLDocument !== "undefined" && !(document instanceof HTMLDocument)) {
+      if (Object.getPrototypeOf(HTMLDocument.prototype) !== XMLDocument.prototype) Object.setPrototypeOf(HTMLDocument.prototype, XMLDocument.prototype);
+      Object.setPrototypeOf(document, HTMLDocument.prototype);
+    }
+  } catch (e) {}
+  document.createElement = function(tag, opts) {
+    var node = document.createElementNS(ns, tag, opts);
+    Object.defineProperty(node, "tagName", { get: function() { return node.localName.toUpperCase(); }, configurable: true });
+    return node;
+  };
+  var root = document.documentElement;
+  if (root && root.namespaceURI === "http://www.w3.org/2000/svg") {
+    var append = root.appendChild.bind(root);
+    var routed = new WeakSet();
+    var virtualTail = false;
+    root.appendChild = function(node) {
+      virtualTail = node.namespaceURI === ns;
+      if (!virtualTail) return append(node);
+      routed.add(node);
+      return body.appendChild(node);
+    };
+    var proto = root, last;
+    while (proto && !last) { last = Object.getOwnPropertyDescriptor(proto, "lastElementChild"); proto = Object.getPrototypeOf(proto); }
+    if (last && last.get) Object.defineProperty(root, "lastElementChild", { configurable: true, get: function() {
+      var tail = body.lastElementChild;
+      return virtualTail && tail && routed.has(tail) ? tail : last.get.call(root);
+    } });
+  }
+  document.write = function() {
+    var parsed = new DOMParser().parseFromString(Array.prototype.join.call(arguments, ""), "text/html");
+    function mount(source, target) {
+      Array.from(source.childNodes).forEach(function(node) {
+        var copy = document.importNode(node, true);
+        var scripts = copy.nodeType === 1 ? (copy.localName === "script" ? [copy] : Array.from(copy.querySelectorAll("script"))) : [];
+        scripts.forEach(function(old) {
+          var active = document.createElement("script"); active.async = false;
+          Array.from(old.attributes).forEach(function(attr) { active.setAttribute(attr.name, attr.value); });
+          active.textContent = old.textContent;
+          if (old === copy) copy = active; else old.replaceWith(active);
+        });
+        target.appendChild(copy);
+      });
+    }
+    mount(parsed.head, head); mount(parsed.body, body);
+  };
+  document.writeln = function() { document.write(Array.prototype.join.call(arguments, "") + "\n"); };
+  var elementProto = Element.prototype;
+  var innerHtml = Object.getOwnPropertyDescriptor(elementProto, "innerHTML");
+  if (innerHtml && innerHtml.set) {
+    Object.defineProperty(elementProto, "innerHTML", {
+      configurable: true,
+      get: innerHtml.get,
+      set: function(markup) {
+        if (this.namespaceURI !== ns || typeof markup !== "string") return innerHtml.set.call(this, markup);
+        var parsed = new DOMParser().parseFromString(markup, "text/html");
+        var target = this.localName === "template" && this.content ? this.content : this;
+        while (target.firstChild) target.removeChild(target.firstChild);
+        var fragment = document.createDocumentFragment();
+        Array.from(parsed.body.childNodes).forEach(function(node) { fragment.appendChild(document.importNode(node, true)); });
+        target.appendChild(fragment);
+      }
+    });
+  }
+  var insertAdjacent = elementProto.insertAdjacentHTML;
+  if (insertAdjacent) {
+    elementProto.insertAdjacentHTML = function(position, markup) {
+      if (this.namespaceURI !== ns || typeof markup !== "string") return insertAdjacent.call(this, position, markup);
+      var parsed = new DOMParser().parseFromString(markup, "text/html");
+      var fragment = document.createDocumentFragment();
+      Array.from(parsed.body.childNodes).forEach(function(node) { fragment.appendChild(document.importNode(node, true)); });
+      var where = String(position).toLowerCase();
+      if (where === "afterbegin") this.insertBefore(fragment, this.firstChild);
+      else if (where === "beforeend") this.appendChild(fragment);
+      else if (where === "beforebegin") this.parentNode.insertBefore(fragment, this);
+      else if (where === "afterend") this.parentNode.insertBefore(fragment, this.nextSibling);
+    };
+  }
+  var define = function(name, descriptor) {
+    if (name in document) return;
+    try { Object.defineProperty(document, name, Object.assign({ configurable: true }, descriptor)); } catch (e) {}
+  };
+  var collection = function(selector) { return function() { return document.querySelectorAll(selector); }; };
+  define("images", { get: collection("img") });
+  define("embeds", { get: collection("embed") });
+  define("plugins", { get: collection("embed") });
+  define("links", { get: collection("a[href], area[href]") });
+  define("anchors", { get: collection("a[name]") });
+  define("forms", { get: collection("form") });
+  define("scripts", { get: collection("script") });
+  define("scrollingElement", { get: function() { return body; } });
+  define("designMode", { get: function() { return "off"; }, set: function() {} });
+  define("execCommand", { value: function() { return false; } });
+  define("queryCommandSupported", { value: function() { return false; } });
+  define("dir", { get: function() { return body.dir || ""; }, set: function(value) { body.dir = value; } });
+  try {
+    var open = document.open;
+    document.open = function() { try { return open.apply(document, arguments); } catch (e) { return document; } };
+  } catch (e) {}
+  try {
+    var close = document.close;
+    document.close = function() { try { return close.apply(document, arguments); } catch (e) {} };
+  } catch (e) {}
+})();;
+
+window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    window.dataLayer.push(arguments);
+  }
+  gtag('js', new Date());
+  gtag('config', 'G-DQZPCVEF89');;
+
+(function() {
+  var ns = "http://www.w3.org/1999/xhtml";
+  var d = document;
+  var b = d.querySelector("body");
+
+  function loadModules() {
+    var mods = [{"src":"././chunks/index.RnLSMZA8l9wqyernsIMn.js","code":null},{"src":"././chunks/common.xsTjgGN8l9wqyernxegB.js","code":null},{"src":"././chunks/vendor.HQkQ4d16l9wqyernPd8M.js","code":null}];
+    var chain = Promise.resolve();
+    mods.forEach(function(m) {
+      chain = chain.then(function() {
+        var url = m.src;
+        if (!url) url = URL.createObjectURL(new Blob([m.code], { type: "text/javascript" }));
+        return import(url).catch(function(error) { console.error("[svg] module failed", url, error); });
+      });
+    });
+    chain.then(function() { d.dispatchEvent(new Event("DOMContentLoaded")); });
+  }
+
+  var srcs = ["https://www.googletagmanager.com/gtag/js?id=G-DQZPCVEF89"];
+  var pending = srcs.length;
+  function done() { if (--pending === 0) loadModules(); }
+  srcs.forEach(function(u) {
+    var s = d.createElementNS(ns, "script");
+    s.setAttribute("src", u);
+    s.async = false;
+    s.onload = done;
+    s.onerror = done;
+    b.appendChild(s);
+  });
+})();
+  ]]></script>
+</svg>
